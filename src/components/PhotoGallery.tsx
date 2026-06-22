@@ -8,6 +8,10 @@ type Props = {
   variant: 'her' | 'ours'
 }
 
+function photoSrc(path: string) {
+  return `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`
+}
+
 export function PhotoGallery({ variant }: Props) {
   const { ref, visible } = useInView()
   const photos = variant === 'her' ? content.herPhotos : content.ourPhotos
@@ -64,7 +68,7 @@ export function PhotoGallery({ variant }: Props) {
               transition={{ type: 'spring', stiffness: 100, delay: i * 0.05 }}
             >
               <div className="polaroid-img-wrap">
-                <img src={photo.src} alt={photo.caption} loading="lazy" />
+                <img src={photoSrc(photo.src)} alt={photo.caption} loading="lazy" />
               </div>
               <figcaption>{photo.caption}</figcaption>
             </motion.figure>
