@@ -1,0 +1,23 @@
+.music-section {
+  padding: 4rem 1.5rem 5rem;
+}
+
+.music-note {
+  font-size: 3rem;
+  color: #6ea8fe;
+  text-shadow: 0 0 24px rgba(110, 168, 254, 0.5);
+  margin: 1.5rem 0;
+}
+
+.spotify-wrap {
+  width: min(100%, 480px);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4);
+}
+
+.spotify-wrap iframe {
+  border: none;
+  border-radius: 12px;
+  display: block;
+}

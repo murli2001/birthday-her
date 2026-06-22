@@ -1,0 +1,61 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-script {
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 4.5vw, 1.5rem);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+  line-height: 1.2;
+}
+
+.hero-name {
+  font-family: var(--font-display);
+  font-size: clamp(2.75rem, 14vw, 5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  background: linear-gradient(135deg, var(--lily-white) 0%, var(--lily-pink) 40%, var(--accent-red) 75%, var(--lily-pink) 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 4s ease-in-out infinite;
+  margin-bottom: 0.75rem;
+}
+
+.hero-tagline {
+  max-width: 20rem;
+}
+
+@keyframes shimmer {
+  0%,
+  100% {
+    background-position: 0% center;
+  }
+  50% {
+    background-position: 100% center;
+  }
+}
+
+.hero-decor {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.hero-decor-item {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+
+@media (max-width: 380px) {
+  .hero-decor-item svg {
+    transform: scale(0.8);
+  }
+}

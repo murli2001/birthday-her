@@ -1,0 +1,55 @@
+.gift-section {
+  padding: 4rem 1.5rem 6rem;
+  min-height: 100dvh;
+}
+
+.gift-box {
+  margin: 2.5rem auto 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.gift-box:not(.opened):hover {
+  transform: scale(1.05);
+}
+
+.gift-lid {
+  font-size: 2rem;
+  margin-bottom: -0.5rem;
+  z-index: 1;
+}
+
+.gift-body {
+  font-size: 5rem;
+  filter: drop-shadow(0 8px 24px rgba(244, 165, 184, 0.3));
+}
+
+.gift-hint {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.gift-reveal {
+  max-width: 420px;
+  margin: 1.5rem auto 0;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+}
+
+.gift-message {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.site-footer {
+  margin-top: 4rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  opacity: 0.6;
+}

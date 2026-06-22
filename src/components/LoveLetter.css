@@ -1,0 +1,51 @@
+.letter-section {
+  padding-bottom: 5rem;
+}
+
+.letter-card {
+  position: relative;
+  width: min(100%, 520px);
+  margin-top: 2rem;
+  padding: 2.5rem 2rem 2rem;
+  background: var(--bg-card);
+  border-radius: 12px;
+  text-align: left;
+  color: #2c2420;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.4);
+}
+
+.letter-date {
+  font-size: 0.8rem;
+  color: #8a8078;
+  margin-bottom: 1.25rem;
+}
+
+.letter-salutation {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 5vw, 1.4rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--accent-deep);
+  margin-bottom: 1.25rem;
+}
+
+.letter-body p {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: #4a4440;
+  margin-bottom: 1rem;
+}
+
+.letter-signature {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--accent-deep);
+  margin-top: 1.5rem;
+}
+
+.letter-flower {
+  position: absolute;
+  bottom: 1rem;
+  right: 1.25rem;
+}

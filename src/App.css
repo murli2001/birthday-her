@@ -1,0 +1,8 @@
+.main-content {
+  position: relative;
+  z-index: 1;
+}
+
+.main-content > section:nth-child(even) {
+  background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.015), transparent);
+}

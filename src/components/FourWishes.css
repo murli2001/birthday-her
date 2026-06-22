@@ -1,0 +1,151 @@
+.wishes-section {
+  padding-bottom: calc(3rem + env(safe-area-inset-bottom));
+  min-height: 100dvh;
+  min-height: 100svh;
+}
+
+.wishes-privacy {
+  max-width: 22rem;
+}
+
+.wishes-privacy strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.wishes-aside {
+  margin-top: 1.25rem;
+  font-size: 0.85rem;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--text-muted);
+  max-width: 20rem;
+  line-height: 1.55;
+}
+
+.wishes-lock-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1.25rem;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: rgba(244, 165, 184, 0.08);
+  border: 1px solid rgba(244, 165, 184, 0.2);
+}
+
+.wishes-form {
+  width: min(100%, 400px);
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.wish-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  text-align: left;
+}
+
+.wish-number {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.wish-field textarea {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.5;
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  resize: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.wish-field textarea::placeholder {
+  color: var(--text-muted);
+  opacity: 0.7;
+}
+
+.wish-field textarea:focus {
+  outline: none;
+  border-color: rgba(244, 165, 184, 0.45);
+  box-shadow: 0 0 0 3px rgba(244, 165, 184, 0.12);
+}
+
+.wishes-error {
+  font-size: 0.85rem;
+  color: #ff8a8a;
+}
+
+.wishes-submit {
+  margin-top: 0.5rem;
+  width: 100%;
+  justify-content: center;
+}
+
+.wishes-submit:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.wishes-sealed {
+  margin-top: 2.5rem;
+  padding: 2rem 1.5rem;
+  max-width: 360px;
+}
+
+.sealed-envelope {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  filter: drop-shadow(0 8px 24px rgba(244, 165, 184, 0.25));
+}
+
+.sealed-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 6vw, 1.85rem);
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  background: linear-gradient(135deg, var(--lily-white) 0%, var(--lily-pink) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sealed-text {
+  font-size: 0.95rem;
+  font-weight: 300;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.sealed-sparkles {
+  margin-top: 1.25rem;
+  letter-spacing: 0.75rem;
+  color: var(--accent);
+  opacity: 0.6;
+  font-size: 0.85rem;
+}
+
+.wishes-section .site-footer {
+  margin-top: 3rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  opacity: 0.6;
+}

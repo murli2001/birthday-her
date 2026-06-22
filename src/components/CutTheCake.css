@@ -1,0 +1,146 @@
+.cake-section {
+  padding: 4rem 1.5rem 5rem;
+}
+
+.cake-area {
+  margin: 2rem 0 1rem;
+}
+
+.cake {
+  position: relative;
+  width: min(280px, 80vw);
+  margin: 0 auto;
+  cursor: crosshair;
+  user-select: none;
+  touch-action: none;
+}
+
+.cake.dragging {
+  cursor: grabbing;
+}
+
+.cake-layers {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.layer {
+  border-radius: 8px;
+  position: relative;
+}
+
+.layer-top {
+  width: 100%;
+  height: 48px;
+  background: linear-gradient(to bottom, #ffb3c6, #ff8fab);
+  border-radius: 8px 8px 0 0;
+  border-top: 6px solid #fff;
+}
+
+.layer-mid {
+  width: 92%;
+  height: 40px;
+  background: linear-gradient(to bottom, #ffd166, #f4a261);
+  margin-top: -2px;
+}
+
+.layer-bot {
+  width: 84%;
+  height: 36px;
+  background: linear-gradient(to bottom, #e76f51, #c44d6a);
+  margin-top: -2px;
+  border-radius: 0 0 6px 6px;
+}
+
+.cake-plate {
+  width: 110%;
+  height: 12px;
+  background: #2a2a2e;
+  border-radius: 4px;
+  margin-top: 4px;
+}
+
+.candles {
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 24px;
+}
+
+.mini-candle {
+  width: 6px;
+  height: 16px;
+  background: #fff8e7;
+  border-radius: 1px;
+  position: relative;
+}
+
+.mini-flame {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 8px;
+  height: 12px;
+  background: radial-gradient(ellipse, #ffd166, #ff6b35);
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  animation: flicker 0.6s ease-in-out infinite alternate;
+}
+
+.cut-indicator {
+  position: absolute;
+  top: -10%;
+  bottom: 10%;
+  width: 3px;
+  background: rgba(255, 255, 255, 0.8);
+  transform: translateX(-50%);
+  pointer-events: none;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+}
+
+.cake.cut {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  cursor: default;
+}
+
+.cake-half {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 48%;
+}
+
+.cake-half .layer.half {
+  width: 100%;
+}
+
+.cake-half.left .layer-top.half {
+  border-radius: 8px 0 0 0;
+}
+
+.cake-half.right .layer-top.half {
+  border-radius: 0 8px 0 0;
+}
+
+.cake-hint {
+  margin-top: 0.5rem;
+}
+
+.cake-celebration {
+  margin-top: 1.5rem;
+}
+
+.cake-celebration p {
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+}
+
+.slices {
+  font-size: 1.5rem;
+  letter-spacing: 0.5rem;
+}
