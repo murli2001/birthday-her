@@ -6,8 +6,9 @@ export async function submitWishes(wishes: string[]): Promise<{ ok: boolean }> {
   if (!key) {
     if (import.meta.env.DEV) {
       console.info('[dev] Wishes (no web3forms key set):', wishes)
+      return { ok: true }
     }
-    return { ok: true }
+    return { ok: false }
   }
 
   try {
@@ -18,11 +19,6 @@ export async function submitWishes(wishes: string[]): Promise<{ ok: boolean }> {
         access_key: key,
         subject: content.wishes.emailSubject,
         from_name: 'Birthday Surprise',
-        botcheck: false,
-        wish_1: wishes[0],
-        wish_2: wishes[1],
-        wish_3: wishes[2],
-        wish_4: wishes[3],
         message: [
           `Birthday wishes from ${content.partnerFirstName}:`,
           '',
@@ -31,11 +27,15 @@ export async function submitWishes(wishes: string[]): Promise<{ ok: boolean }> {
           `3. ${wishes[2]}`,
           `4. ${wishes[3]}`,
         ].join('\n'),
+        wish_1: wishes[0],
+        wish_2: wishes[1],
+        wish_3: wishes[2],
+        wish_4: wishes[3],
       }),
     })
 
-    const data = (await res.json()) as { success?: boolean }
-    return { ok: data.success === true }
+    const data = (await res.json()) as { success?: boolean; message?: string }
+    return { ok: res.ok && data.success === true }
   } catch {
     return { ok: false }
   }
