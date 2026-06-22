@@ -61,7 +61,7 @@ export const content = {
    * 2. Paste it below before you share the site with her
    */
   wishes: {
-    web3formsAccessKey: '',
+    web3formsAccessKey: '81b88b55-f7ec-4c64-87fa-cf89936fb3e7',
     emailSubject: "Swati's 4 birthday wishes ✨",
   },
 } as const
